@@ -188,8 +188,8 @@ async function proteger(box,alvo,mostrar,proposta=null,editar=null,aviso=''){
  }
  const erroLimite='Muitas consultas em pouco tempo. Aguarde alguns minutos e tente novamente.'
  box.innerHTML='<p role="status">Preparando a verificação…</p>'
- let q,sid
- try{sid=sessaoEF();q=await servico('desafio',null,{alvo,sid})}
+ let q,sessao
+ try{sessao=sessaoEF();q=await servico('desafio',null,{alvo,sessao})}
  catch{return falhar('Não foi possível carregar a verificação. Confira sua conexão.')}
  if(!box.isConnected)return
  if(q.erro==='limite')return falhar(erroLimite)
@@ -209,7 +209,7 @@ async function proteger(box,alvo,mostrar,proposta=null,editar=null,aviso=''){
   btn.textContent=envio?'Enviando…':'Verificando…'
   let r
   try{
-   r=await servico(envio?'proposta':'contato',{...proposta,alvo,sid,token:q.id,resposta:input.value.trim(),website:form.elements.website.value})
+   r=await servico(envio?'proposta':'contato',{...proposta,alvo,sessao,token:q.id,resposta:input.value.trim(),website:form.elements.website.value})
   }catch{
    return envio?falhar('Não foi possível confirmar o recebimento. Consulte a coordenação antes de reenviar.',false):falhar('Não foi possível consultar o contato.')
   }
