@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1978c2">
+<title>Estágios em Engenharia Física | IF · UFG</title>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="wrap mast">
+<small class="experimental">plataforma experimental</small>
+<a class="brand" data-url="if"><img src="if-colorida.png" alt="Instituto de Física · Universidade Federal de Goiás" width="604" height="247"></a>
+<a href="#inicio" class="course"><span>Engenharia Física</span><strong>Portal de Estágios</strong></a>
+</div>
+<nav aria-label="Navegação"><div class="wrap">
+<a href="#inicio">Início</a><a href="#guia">Guia de estágio</a><a href="#trajetorias">Trajetórias</a>
+<button data-ac="contact"><i data-i="mail"></i>Contato</button>
+</div></nav>
+</header>
+<main id="conteudo" tabindex="-1">
+<section id="inicio" class="page">
+<h1 class="sr">Estágios em Engenharia Física na UFG</h1>
+<div class="wrap choices">
+<section class="choice">
+<h2><i data-i="cap"></i>Para estudantes</h2>
+<a href="#vagas">Vagas de Engenharia Física</a>
+<a href="#empresas">Empresas e instituições</a>
+<a href="#ufg">Estágios dentro da UFG</a>
+</section>
+<section class="choice">
+<h2><i data-i="company"></i>Para empresas</h2>
+<button data-ac="post">Cadastrar uma vaga</button>
+<button data-ac="future">Posso oferecer vagas no futuro</button>
+<a href="#convenio">Como formalizar o estágio</a>
+</section>
+</div>
+<div class="wrap"><details class="advice">
+<summary><i data-i="book"></i><span>Como escolher um estágio?</span></summary>
+<div><p><strong>O estágio pode ser sua ponte para o mercado de trabalho.</strong> Ele tem um objetivo diferente da iniciação científica (IC) e do trabalho de conclusão de curso (TCC). É uma oportunidade de assumir responsabilidades em uma equipe e aplicar o que você aprendeu em situações reais.</p>
+<p>Se você quer trabalhar no setor privado, priorize estágios em empresas. Procure acompanhar um projeto desde o pedido do cliente até a entrega e observe como a equipe equilibra prazos, custos e qualidade.</p>
+<p><strong>Vale a pena começar cedo?</strong> Embora não haja carga horária mínima para iniciar o estágio não obrigatório, vale a pena avaliar se este é o melhor momento. As disciplinas básicas exigem bastante tempo de estudo. Com uma base mais sólida, você terá mais condições de participar de projetos técnicos e aproveitar a experiência.</p>
+<p>Antes de aceitar, pergunte quem vai orientar você, quais atividades vai desenvolver e como receberá retorno sobre seu trabalho. Se escolher uma unidade da UFG ou um instituto de pesquisa, procure também essa vivência profissional.</p>
+<p>Aproveite o estágio para aprender com a equipe e mostrar o que sabe fazer. A empresa pode efetivar você ao final ou lembrar do seu trabalho quando surgir uma nova vaga.</p>
+<a href="#empresas">Consultar empresas</a></div>
+</details></div>
+</section>
+<div class="wrap back" hidden><a href="#inicio">Início</a> <span aria-hidden="true">/</span> <span id="place"></span></div>
+<section id="ufg" class="page wrap content" hidden>
+<h1>Estágios na UFG</h1>
+<p class="lead">Pergunte à equipe sobre vagas, supervisão e atividades profissionais do estágio. IC e TCC têm objetivos diferentes.</p>
+<h2 class="division">Já receberam estudantes de Engenharia Física</h2>
+<div id="hosted" class="directory"></div>
+<h2 class="division">Outras unidades para consultar</h2>
+<div id="other" class="directory"></div>
+<p class="footnote">O histórico de estágios não indica vagas abertas. Veja também as <a href="#vagas">vagas do curso</a>.</p>
+</section>
+<section id="empresas" class="page wrap content" hidden>
+<div class="row titlebar"><h1>Empresas e instituições</h1><a class="link" href="#vagas">Ver vagas do curso →</a></div>
+<div class="filtrosEF"><label class="search orgSearch"><i data-i="search"></i><input id="firmFilter" type="search" placeholder="Buscar por nome, cidade ou área" aria-label="Buscar por nome, cidade ou área"></label>
+<label class="quando">Início do estágio <input type="date" id="inicioConvenio" min="2000-01-01" max="2099-12-31"></label>
+<label class="apenas"><input type="checkbox" id="soVigentes"> Só convênios diretos vigentes</label></div>
+<div class="apoioEF"><button class="link" id="verAgente">Consultar empresa ou agente</button><div><span id="fonteAcordos" role="status"></span> <button id="recarregarConvenios">Atualizar</button></div></div>
+<p role="status" id="none" hidden>Nenhum resultado com os filtros atuais. Altere a busca ou a opção de convênio.</p>
+<section class="companyGroup" id="confirmed"><h2 class="division">Empresas e instituições no histórico do curso</h2>
+<p class="hint">Você pode estagiar em outras empresas. Se já tem uma em mente, entre em contato e candidate-se diretamente. Confira com antecedência se o <a data-url="vigentes">convênio com a UFG</a> estará vigente no primeiro dia do estágio.</p>
+<div id="hosts" class="directory"></div>
+<div class="below"><a href="#ufg">Laboratórios e centros da UFG</a><a href="#trajetorias">Ver histórico de estágios</a></div></section>
+<section class="companyGroup"><h2 class="division">Outras empresas de Goiânia e região</h2>
+<p class="hint">Confirme com a empresa se há vagas para Engenharia Física. Clique no convênio para ver os cursos indicados pela UFG. Se não houver registro direto, pergunte qual agente intermedeia a vaga.</p>
+<div class="directory" id="regional"></div></section>
+<details class="companyGroup national"><summary>Referências nacionais em Engenharia Física</summary>
+<p class="note"><strong>Estágio em outra cidade</strong><br>Se puder dedicar um semestre inteiro ao estágio, considere oportunidades em outras cidades. Converse com a coordenação antes da matrícula para planejar as disciplinas e confira se a bolsa e os auxílios cobrem os custos de moradia e transporte.</p>
+<div id="national" class="directory"></div></details>
+</section>
+<section id="vagas" class="page wrap content" hidden>
+<div class="row titlebar"><h1>Vagas de Engenharia Física</h1><button class="btn dark" data-ac="post">Cadastrar uma vaga</button></div>
+<p class="hint" role="status" hidden id="jobStatus">Consultando o mural…</p>
+<div id="noJobs" class="openings" hidden><h2>Nenhuma vaga publicada no momento</h2>
+<p>Consulte o histórico do curso ou candidate-se diretamente a outra empresa. O convênio deve estar vigente desde o primeiro dia do estágio.</p>
+<a class="btn dark" href="#empresas">Consultar empresas e instituições →</a></div>
+<div id="jobPanel" hidden>
+<div class="filters">
+<label class="search"><i data-i="search"></i><input type="search" id="search" placeholder="Cargo, empresa ou cidade" aria-label="Buscar por cargo, empresa ou cidade"></label>
+<select id="area" aria-label="Área"><option value="">Todas as áreas</option></select>
+<select id="mode" aria-label="Modalidade"><option value="">Modalidade</option><option>Presencial</option><option>Híbrido</option><option>Remoto</option></select>
+</div>
+<div id="cards" class="grid" aria-live="polite"></div>
+<div class="row morebar"><span id="count" role="status"></span><button class="btn light" data-ac="more" id="more">Ver todas as vagas</button><button class="link" data-ac="saved" aria-pressed="false"><i data-i="bookmark"></i><span id="slabel">Vagas salvas</span></button></div>
+</div>
+<div class="below"><a href="#empresas" id="jobsDirectory">Empresas e instituições</a><a href="#ufg">Estágios dentro da UFG</a></div>
+<details class="smallLinks"><summary>Outros murais de vagas</summary><a data-url="mural">Mural da UFG</a><a data-url="agentes">Agentes de integração</a></details>
+</section>
+<section id="convenio" class="page wrap content" hidden>
+<div class="reading"><h1>Como formalizar o estágio</h1>
+<p>Consulte o convênio da empresa com a UFG antes de definir a data de início. Se ainda não houver convênio aplicável, solicite a formalização com antecedência. Ele precisa estar vigente desde o primeiro dia de estágio.</p>
+<div class="below"><a data-url="vigentes">Verificar convênio</a><a data-url="empresas">Solicitar convênio</a></div>
+<p>O supervisor da empresa e o estudante preenchem juntos o Termo de Compromisso de Estágio (TCE) e o Plano de Atividades. A coordenação do curso orienta a formalização e as assinaturas antes do início das atividades.</p>
+<div class="below"><button class="btn dark" data-ac="post">Cadastrar uma vaga em Engenharia Física</button><button class="link" data-ac="contact">Falar com a coordenação</button></div></div>
+</section>
+<section id="trajetorias" class="page content" hidden><div class="wrap">
+<div class="row titlebar"><h1>Trajetórias de estágio</h1><select id="year" aria-label="Período de registro"><option value="">Todos os períodos</option></select></div>
+<p class="hint">Cada registro corresponde a uma entrada no histórico do curso. Um estudante pode ter mais de um registro.</p>
+<div id="directoryHistory" class="stats"><div><h3>Registros por período</h3><div id="bars"></div><p id="summary" aria-live="polite"></p></div>
+<div><h3>Destinos registrados</h3>
+<table><thead><tr><th>Empresa ou instituição</th><th>Registros</th></tr></thead><tbody id="paths"></tbody></table></div></div>
+<div class="below"><a href="#empresas">Consultar empresas</a><a href="#vagas">Ver vagas do curso</a></div></div></section>
+<section class="page content" hidden id="guia"><div class="wrap reading">
+<h1>Guia de estágio de Engenharia Física</h1>
+<p class="lead">Do primeiro contato com a coordenação até a entrega do relatório.</p>
+<ol class="steps" id="steps">
+<li><h2>Fale com a coordenação antes do semestre</h2>
+<p>Antes do início do semestre letivo, informe ao coordenador de estágio quando pretende começar, qual modalidade deseja e se já tem uma proposta. Combine os prazos de matrícula e de entrega dos documentos.</p>
+<button data-ac="contact" class="link">Falar com o coordenador</button></li>
+<li><h2>Confira seu histórico escolar</h2>
+<p><b>Obrigatório (ECO)</b> · Você precisa de pelo menos <strong>2.848 horas-aula</strong> em disciplinas aprovadas e de aprovação nas disciplinas dos sete primeiros períodos. Pelo fluxo sugerido, é possível começar a partir do 8º período.</p>
+<p><b>Não obrigatório (ECNO)</b> · Não há carga horária mínima nem período mínimo para começar. Converse com a coordenação para planejar uma jornada compatível com seus estudos.</p>
+<p class="hint">Os requisitos do ECO referem-se à grade de 2013. Para o ECNO, consulte a <a data-url="ecno">orientação atual da PROGRAD</a>.</p></li>
+<li><h2>Escolha o local e verifique o convênio</h2>
+<p>Consulte as <a href="#vagas">vagas do curso</a> ou fale com uma das <a href="#empresas">empresas e instituições</a>. Você também pode procurar diretamente uma empresa que não aparece na lista e se candidatar por conta própria. Para um estágio externo, confira com antecedência se o convênio cobre o período previsto. Ele deve estar vigente desde o primeiro dia de estágio.</p>
+<p>Se não houver convênio aplicável, peça à empresa que solicite a formalização à UFG. Se houver um agente de integração, confirme com a coordenação se o convênio dele atende ao seu caso.</p>
+<div class="below"><a data-url="vigentes">Consultar convênios</a><a href="#convenio">Orientações para a empresa</a></div></li>
+<li><h2>Combine a jornada com o supervisor</h2>
+<p>No estágio obrigatório, planeje cumprir ao menos <strong>320 horas-aula</strong> no local de estágio durante o semestre. Com aulas regulares, o limite é de <strong>6 horas por dia e 30 horas por semana</strong>. Os horários devem ser compatíveis com as aulas.</p>
+<details><summary>Como distribuir a carga horária?</summary>
+<p>Exemplos em uma empresa, com cinco dias por semana, para planejar 320 horas de atividade.</p>
+<table><thead><tr><th>Por dia</th><th>Por semana</th><th>Tempo previsto</th></tr></thead>
+<tbody><tr><td>4 h</td><td>20 h</td><td>16 semanas</td></tr><tr><td>5 h</td><td>25 h</td><td>12 semanas e 4 dias</td></tr><tr><td>6 h</td><td>30 h</td><td>10 semanas e mais 20 h</td></tr></tbody></table>
+<p>Reserve tempo para feriados, avaliações e relatórios. Confirme a contagem das horas com a coordenação. Em órgãos públicos, confira as jornadas aceitas.</p>
+<p>Para o obrigatório, o regulamento prevê até 40 h semanais no verão sem disciplinas regulares ou em semestre sem aulas presenciais programadas, nas condições do art. 8º. Confirme a exceção com a coordenação antes de assinar.</p></details></li>
+<li><h2>Preencha o TCE e o Plano de Atividades</h2>
+<p>Com o supervisor da empresa ou instituição, preencha o <strong>Termo de Compromisso de Estágio (TCE)</strong> e o <strong>Plano de Atividades</strong>. Confiram as datas, a jornada, as atividades previstas e os dados do supervisor. Combine também a orientação com um professor do curso.</p>
+<p><b>Obrigatório</b> · Envie os dois documentos preenchidos ao coordenador de estágio de Engenharia Física. Ele abrirá o processo no SEI com as informações recebidas e orientará a coleta das assinaturas.</p>
+<p><b>Não obrigatório</b> · Encaminhe os documentos à coordenação para conferência e siga as <a data-url="novo">instruções de peticionamento da Central de Estágios</a>.</p>
+<button class="link" data-ac="contact">Consultar e-mail da coordenação</button></li>
+<li><h2>Aguarde as assinaturas antes de começar</h2>
+<p>Confirme a formalização do estágio e as assinaturas do TCE e do Plano de Atividades. Para o obrigatório, confira também sua matrícula na disciplina. Comece apenas após a autorização da coordenação.</p></li>
+<li><h2>Registre as atividades e entregue os relatórios</h2>
+<p>Guarde o controle de frequência e acompanhe os prazos com seu orientador. No obrigatório em empresas, programe os relatórios de 160 e 320 horas-aula. Em órgãos públicos, confirme os prazos específicos com a coordenação. Combine a apresentação do trabalho antes do encerramento do semestre.</p></li>
+</ol>
+<details class="smallLinks"><summary>Documentos e normas do estágio</summary>
+<a data-url="ppc">PPC de Engenharia Física · seção 6</a><a data-url="reg">Estágio obrigatório · arts. 7º e 8º do regulamento</a><a data-url="obrig">Estágio obrigatório</a><a data-url="formularios">Formulários do não obrigatório</a><a data-url="lei">Lei do Estágio · art. 10</a></details>
+</div></section>
+</main>
+<footer><div class="wrap row"><span>Engenharia Física · Instituto de Física · UFG</span><div><a href="#guia">Guia de estágio</a><a data-url="estagios">Estágios UFG</a></div></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle"><button class="close" aria-label="Fechar" data-ac="close"><i data-i="close"></i></button><div id="inside"></div></dialog>
+<script src="dados.js"></script><script src="portal.js"></script><script src="base-ufg.js"></script><script src="convenios.js"></script>
+</body></html>
